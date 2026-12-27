@@ -1,0 +1,88 @@
+=== Remote Access diagnostic 1.5.20 ===
+2026-12-28 04:09:56 #1 [startup] mulai tt.mgagah.my.id:6837
+2026-12-28 04:09:56 #2 [startup] luaDir=nil luadir=nil
+2026-12-28 04:09:56 #3 [startup] log file=RemoteAccess.log dirs=/storage/emulated/0/解说 | /sdcard/解说 | /storage/emulated/0/Jieshuo | /sdcard/Jieshuo
+2026-12-28 04:09:56 #4 [connect] OK role=master channel=rmt/pnl/my.id/key/nvda/remote6995
+2026-12-28 04:09:56 #5 [tahap] master: MN.connect selesai ok=true
+2026-12-28 04:09:56 #6 [tahap] master: mulai startMaster
+2026-12-28 04:09:56 #7 [tahap] master: startMaster selesai
+2026-12-28 04:09:56 #8 [terima] {"type": "channel_joined", "channel": "rmt/pnl/my.id/key/nvda/remote6995", "user_ids": [334], "clients": [{"id": 334, "connection_type": "slave"}]}
+2026-12-28 04:10:15 #9 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
+2026-12-28 04:10:15 #10 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
+2026-12-28 04:10:17 #11 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
+2026-12-28 04:10:17 #12 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
+2026-12-28 04:10:19 #13 [kirim] {"type": "key", "vk_code": 16, "extended": false, "pressed": true}
+2026-12-28 04:10:19 #14 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
+2026-12-28 04:10:19 #15 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
+2026-12-28 04:10:19 #16 [kirim] {"type": "key", "vk_code": 16, "extended": false, "pressed": false}
+2026-12-28 04:10:20 #17 [kirim] {"type": "key", "vk_code": 16, "extended": false, "pressed": true}
+2026-12-28 04:10:20 #18 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
+2026-12-28 04:10:20 #19 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
+2026-12-28 04:10:20 #20 [kirim] {"type": "key", "vk_code": 16, "extended": false, "pressed": false}
+2026-12-28 04:10:22 #21 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": true}
+2026-12-28 04:10:22 #22 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": false}
+2026-12-28 04:10:23 #23 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": true}
+2026-12-28 04:10:23 #24 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": false}
+2026-12-28 04:10:30 #25 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 04:10:30 #26 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 04:10:31 #27 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 04:10:31 #28 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 04:10:37 #29 [kirim] {"type": "key", "vk_code": 34, "extended": true, "pressed": true}
+2026-12-28 04:10:37 #30 [kirim] {"type": "key", "vk_code": 34, "extended": true, "pressed": false}
+2026-12-28 04:10:37 #31 [terima] {"type": "ping"}
+2026-12-28 04:10:40 #32 [kirim] {"type": "key", "vk_code": 17, "extended": false, "pressed": true}
+2026-12-28 04:10:40 #33 [kirim] {"type": "key", "vk_code": 65, "extended": false, "pressed": true}
+2026-12-28 04:10:40 #34 [kirim] {"type": "key", "vk_code": 65, "extended": false, "pressed": false}
+2026-12-28 04:10:40 #35 [kirim] {"type": "key", "vk_code": 17, "extended": false, "pressed": false}
+2026-12-28 04:10:51 #36 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": true}
+2026-12-28 04:10:51 #37 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
+2026-12-28 04:10:51 #38 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
+2026-12-28 04:10:51 #39 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": false}
+2026-12-28 04:10:53 #40 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": true}
+2026-12-28 04:10:53 #41 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
+2026-12-28 04:10:53 #42 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
+2026-12-28 04:10:53 #43 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": false}
+2026-12-28 04:10:55 #44 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": true}
+2026-12-28 04:10:55 #45 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
+2026-12-28 04:10:55 #46 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
+2026-12-28 04:10:55 #47 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": false}
+2026-12-28 04:10:57 #48 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": true}
+2026-12-28 04:10:57 #49 [kirim] {"type": "key", "vk_code": 115, "extended": false, "pressed": true}
+2026-12-28 04:10:57 #50 [kirim] {"type": "key", "vk_code": 115, "extended": false, "pressed": false}
+2026-12-28 04:10:57 #51 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": false}
+2026-12-28 04:11:01 #52 [kirim] {"type": "key", "vk_code": 91, "extended": true, "pressed": true}
+2026-12-28 04:11:01 #53 [kirim] {"type": "key", "vk_code": 91, "extended": true, "pressed": false}
+2026-12-28 04:11:02 #54 [kirim] {"type": "key", "vk_code": 91, "extended": true, "pressed": true}
+2026-12-28 04:11:02 #55 [kirim] {"type": "key", "vk_code": 91, "extended": true, "pressed": false}
+2026-12-28 04:11:05 #56 [kirim] {"type": "key", "vk_code": 91, "extended": true, "pressed": true}
+2026-12-28 04:11:05 #57 [kirim] {"type": "key", "vk_code": 68, "extended": false, "pressed": true}
+2026-12-28 04:11:05 #58 [kirim] {"type": "key", "vk_code": 68, "extended": false, "pressed": false}
+2026-12-28 04:11:05 #59 [kirim] {"type": "key", "vk_code": 91, "extended": true, "pressed": false}
+2026-12-28 04:11:17 #60 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": true}
+2026-12-28 04:11:17 #61 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
+2026-12-28 04:11:17 #62 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
+2026-12-28 04:11:17 #63 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": false}
+2026-12-28 04:11:19 #64 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": true}
+2026-12-28 04:11:19 #65 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
+2026-12-28 04:11:19 #66 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
+2026-12-28 04:11:19 #67 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": false}
+2026-12-28 04:11:20 #68 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": true}
+2026-12-28 04:11:20 #69 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
+2026-12-28 04:11:20 #70 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
+2026-12-28 04:11:20 #71 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": false}
+2026-12-28 04:12:13 #72 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": true}
+2026-12-28 04:12:13 #73 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
+2026-12-28 04:12:13 #74 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
+2026-12-28 04:12:13 #75 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": false}
+2026-12-28 04:12:29 #76 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": true}
+2026-12-28 04:12:29 #77 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
+2026-12-28 04:12:29 #78 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
+2026-12-28 04:12:29 #79 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": false}
+2026-12-28 04:12:56 #80 [kirim] {"type": "key", "vk_code": 34, "extended": true, "pressed": true}
+2026-12-28 04:12:56 #81 [kirim] {"type": "key", "vk_code": 34, "extended": true, "pressed": false}
+2026-12-28 04:13:20 #82 [close] tutup koneksi
+2026-12-28 04:13:20 #83 [sesi] selesai: disconnect
+2026-12-28 04:13:20 #84 [close] tutup koneksi
+2026-12-28 04:13:20 #85 [sesi] selesai: disconnect
+2026-12-28 04:13:20 #86 [close] tutup koneksi
+2026-12-28 04:13:20 #87 [sesi] selesai: disconnect
