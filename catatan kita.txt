@@ -1,88 +1,419 @@
-=== Remote Access diagnostic 1.5.20 ===
-2026-12-28 04:09:56 #1 [startup] mulai tt.mgagah.my.id:6837
-2026-12-28 04:09:56 #2 [startup] luaDir=nil luadir=nil
-2026-12-28 04:09:56 #3 [startup] log file=RemoteAccess.log dirs=/storage/emulated/0/解说 | /sdcard/解说 | /storage/emulated/0/Jieshuo | /sdcard/Jieshuo
-2026-12-28 04:09:56 #4 [connect] OK role=master channel=rmt/pnl/my.id/key/nvda/remote6995
-2026-12-28 04:09:56 #5 [tahap] master: MN.connect selesai ok=true
-2026-12-28 04:09:56 #6 [tahap] master: mulai startMaster
-2026-12-28 04:09:56 #7 [tahap] master: startMaster selesai
-2026-12-28 04:09:56 #8 [terima] {"type": "channel_joined", "channel": "rmt/pnl/my.id/key/nvda/remote6995", "user_ids": [334], "clients": [{"id": 334, "connection_type": "slave"}]}
-2026-12-28 04:10:15 #9 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
-2026-12-28 04:10:15 #10 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
-2026-12-28 04:10:17 #11 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
-2026-12-28 04:10:17 #12 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
-2026-12-28 04:10:19 #13 [kirim] {"type": "key", "vk_code": 16, "extended": false, "pressed": true}
-2026-12-28 04:10:19 #14 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
-2026-12-28 04:10:19 #15 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
-2026-12-28 04:10:19 #16 [kirim] {"type": "key", "vk_code": 16, "extended": false, "pressed": false}
-2026-12-28 04:10:20 #17 [kirim] {"type": "key", "vk_code": 16, "extended": false, "pressed": true}
-2026-12-28 04:10:20 #18 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
-2026-12-28 04:10:20 #19 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
-2026-12-28 04:10:20 #20 [kirim] {"type": "key", "vk_code": 16, "extended": false, "pressed": false}
-2026-12-28 04:10:22 #21 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": true}
-2026-12-28 04:10:22 #22 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": false}
-2026-12-28 04:10:23 #23 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": true}
-2026-12-28 04:10:23 #24 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": false}
-2026-12-28 04:10:30 #25 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
-2026-12-28 04:10:30 #26 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
-2026-12-28 04:10:31 #27 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
-2026-12-28 04:10:31 #28 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
-2026-12-28 04:10:37 #29 [kirim] {"type": "key", "vk_code": 34, "extended": true, "pressed": true}
-2026-12-28 04:10:37 #30 [kirim] {"type": "key", "vk_code": 34, "extended": true, "pressed": false}
-2026-12-28 04:10:37 #31 [terima] {"type": "ping"}
-2026-12-28 04:10:40 #32 [kirim] {"type": "key", "vk_code": 17, "extended": false, "pressed": true}
-2026-12-28 04:10:40 #33 [kirim] {"type": "key", "vk_code": 65, "extended": false, "pressed": true}
-2026-12-28 04:10:40 #34 [kirim] {"type": "key", "vk_code": 65, "extended": false, "pressed": false}
-2026-12-28 04:10:40 #35 [kirim] {"type": "key", "vk_code": 17, "extended": false, "pressed": false}
-2026-12-28 04:10:51 #36 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": true}
-2026-12-28 04:10:51 #37 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
-2026-12-28 04:10:51 #38 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
-2026-12-28 04:10:51 #39 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": false}
-2026-12-28 04:10:53 #40 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": true}
-2026-12-28 04:10:53 #41 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
-2026-12-28 04:10:53 #42 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
-2026-12-28 04:10:53 #43 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": false}
-2026-12-28 04:10:55 #44 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": true}
-2026-12-28 04:10:55 #45 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
-2026-12-28 04:10:55 #46 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
-2026-12-28 04:10:55 #47 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": false}
-2026-12-28 04:10:57 #48 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": true}
-2026-12-28 04:10:57 #49 [kirim] {"type": "key", "vk_code": 115, "extended": false, "pressed": true}
-2026-12-28 04:10:57 #50 [kirim] {"type": "key", "vk_code": 115, "extended": false, "pressed": false}
-2026-12-28 04:10:57 #51 [kirim] {"type": "key", "vk_code": 18, "extended": false, "pressed": false}
-2026-12-28 04:11:01 #52 [kirim] {"type": "key", "vk_code": 91, "extended": true, "pressed": true}
-2026-12-28 04:11:01 #53 [kirim] {"type": "key", "vk_code": 91, "extended": true, "pressed": false}
-2026-12-28 04:11:02 #54 [kirim] {"type": "key", "vk_code": 91, "extended": true, "pressed": true}
-2026-12-28 04:11:02 #55 [kirim] {"type": "key", "vk_code": 91, "extended": true, "pressed": false}
-2026-12-28 04:11:05 #56 [kirim] {"type": "key", "vk_code": 91, "extended": true, "pressed": true}
-2026-12-28 04:11:05 #57 [kirim] {"type": "key", "vk_code": 68, "extended": false, "pressed": true}
-2026-12-28 04:11:05 #58 [kirim] {"type": "key", "vk_code": 68, "extended": false, "pressed": false}
-2026-12-28 04:11:05 #59 [kirim] {"type": "key", "vk_code": 91, "extended": true, "pressed": false}
-2026-12-28 04:11:17 #60 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": true}
-2026-12-28 04:11:17 #61 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
-2026-12-28 04:11:17 #62 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
-2026-12-28 04:11:17 #63 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": false}
-2026-12-28 04:11:19 #64 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": true}
-2026-12-28 04:11:19 #65 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
-2026-12-28 04:11:19 #66 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
-2026-12-28 04:11:19 #67 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": false}
-2026-12-28 04:11:20 #68 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": true}
-2026-12-28 04:11:20 #69 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
-2026-12-28 04:11:20 #70 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
-2026-12-28 04:11:20 #71 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": false}
-2026-12-28 04:12:13 #72 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": true}
-2026-12-28 04:12:13 #73 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
-2026-12-28 04:12:13 #74 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
-2026-12-28 04:12:13 #75 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": false}
-2026-12-28 04:12:29 #76 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": true}
-2026-12-28 04:12:29 #77 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": true}
-2026-12-28 04:12:29 #78 [kirim] {"type": "key", "vk_code": 9, "extended": false, "pressed": false}
-2026-12-28 04:12:29 #79 [kirim] {"type": "key", "vk_code": 45, "extended": true, "pressed": false}
-2026-12-28 04:12:56 #80 [kirim] {"type": "key", "vk_code": 34, "extended": true, "pressed": true}
-2026-12-28 04:12:56 #81 [kirim] {"type": "key", "vk_code": 34, "extended": true, "pressed": false}
-2026-12-28 04:13:20 #82 [close] tutup koneksi
-2026-12-28 04:13:20 #83 [sesi] selesai: disconnect
-2026-12-28 04:13:20 #84 [close] tutup koneksi
-2026-12-28 04:13:20 #85 [sesi] selesai: disconnect
-2026-12-28 04:13:20 #86 [close] tutup koneksi
-2026-12-28 04:13:20 #87 [sesi] selesai: disconnect
+=== Remote Access diagnostic 1.5.23 ===
+2026-12-28 05:19:06 #1 [startup] mulai tt.mgagah.my.id:6837
+2026-12-28 05:19:06 #2 [startup] luaDir=nil luadir=nil
+2026-12-28 05:19:06 #3 [startup] log file=RemoteAccess.log dirs=/storage/emulated/0/解说 | /sdcard/解说 | /storage/emulated/0/Jieshuo | /sdcard/Jieshuo
+2026-12-28 05:19:06 #4 [connect] OK role=master channel=HPSaleh.NYAMANCENTER.MY.ID
+2026-12-28 05:19:06 #5 [tahap] master: MN.connect selesai ok=true
+2026-12-28 05:19:06 #6 [tahap] master: mulai startMaster
+2026-12-28 05:19:06 #7 [tahap] master: startMaster selesai
+2026-12-28 05:19:06 #8 [sound] connected ditemukan di /storage/emulated/0/解说/Plugin/RemoteAccess/sound/connected.ogg
+2026-12-28 05:19:06 #9 [sound] putar connected
+2026-12-28 05:19:06 #10 [terima] {"type": "channel_joined", "channel": "HPSaleh.NYAMANCENTER.MY.ID", "user_ids": [346], "clients": [{"id": 346, "connection_type": "slave"}]}
+2026-12-28 05:19:06 #11 [peer] peer ada, menunggu nyaman_hello 3 detik
+2026-12-28 05:19:06 #12 [terima] {"type": "nyaman_hello", "device": "phone", "app": "Remote Access", "version": "1.5.23", "origin": 346}
+2026-12-28 05:19:06 #13 [peer] terdeteksi phone
+2026-12-28 05:19:06 #14 [sound] controlling ditemukan di /storage/emulated/0/解说/Plugin/RemoteAccess/sound/controlling.ogg
+2026-12-28 05:19:06 #15 [sound] putar controlling
+2026-12-28 05:19:06 #16 [terima] {"type": "speak", "sequence": ["HP terhubung"], "priority": 2, "origin": 346}
+2026-12-28 05:19:06 #17 [speak] ucapan diterima, panjang 12 karakter
+2026-12-28 05:19:30 #18 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:19:30 #19 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:19:30 #20 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:30 #21 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:30 #22 [terima] {"type": "speak", "sequence": ["Telegram"], "priority": 2, "origin": 346}
+2026-12-28 05:19:30 #23 [speak] ucapan diterima, panjang 8 karakter
+2026-12-28 05:19:32 #24 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:19:32 #25 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:19:32 #26 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:32 #27 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:32 #28 [terima] {"type": "speak", "sequence": ["Perluas dok Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:19:32 #29 [speak] ucapan diterima, panjang 19 karakter
+2026-12-28 05:19:33 #30 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:19:33 #31 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:19:33 #32 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:33 #33 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:33 #34 [terima] {"type": "speak", "sequence": ["Telepon , 1 dari 2 di dok"], "priority": 2, "origin": 346}
+2026-12-28 05:19:33 #35 [speak] ucapan diterima, panjang 25 karakter
+2026-12-28 05:19:34 #36 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:19:34 #37 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:19:34 #38 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:34 #39 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:34 #40 [terima] {"type": "speak", "sequence": ["Message , 2 dari 2 di dok"], "priority": 2, "origin": 346}
+2026-12-28 05:19:34 #41 [speak] ucapan diterima, panjang 25 karakter
+2026-12-28 05:19:34 #42 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:19:34 #43 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:19:35 #44 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:36 #45 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:19:36 #46 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:19:36 #47 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:37 #48 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:19:37 #49 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:19:37 #50 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:39 #51 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": true}
+2026-12-28 05:19:39 #52 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": false}
+2026-12-28 05:19:39 #53 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:39 #54 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:39 #55 [terima] {"type": "speak", "sequence": ["Telepon , 1 dari 2 di dok"], "priority": 2, "origin": 346}
+2026-12-28 05:19:39 #56 [speak] ucapan diterima, panjang 25 karakter
+2026-12-28 05:19:40 #57 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": true}
+2026-12-28 05:19:40 #58 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": false}
+2026-12-28 05:19:41 #59 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:41 #60 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:41 #61 [terima] {"type": "speak", "sequence": ["Perluas dok Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:19:41 #62 [speak] ucapan diterima, panjang 19 karakter
+2026-12-28 05:19:41 #63 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": true}
+2026-12-28 05:19:41 #64 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": false}
+2026-12-28 05:19:42 #65 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:42 #66 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:42 #67 [terima] {"type": "speak", "sequence": ["Telegram"], "priority": 2, "origin": 346}
+2026-12-28 05:19:42 #68 [speak] ucapan diterima, panjang 8 karakter
+2026-12-28 05:19:42 #69 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": true}
+2026-12-28 05:19:42 #70 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": false}
+2026-12-28 05:19:42 #71 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:42 #72 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:19:43 #73 [terima] {"type": "speak", "sequence": ["WhatsApp"], "priority": 2, "origin": 346}
+2026-12-28 05:19:43 #74 [speak] ucapan diterima, panjang 8 karakter
+2026-12-28 05:20:37 #75 [terima] {"type": "ping"}
+2026-12-28 05:22:14 #76 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": true}
+2026-12-28 05:22:14 #77 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": false}
+2026-12-28 05:22:14 #78 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:15 #79 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:15 #80 [terima] {"type": "speak", "sequence": ["TeamTalk X"], "priority": 2, "origin": 346}
+2026-12-28 05:22:15 #81 [speak] ucapan diterima, panjang 10 karakter
+2026-12-28 05:22:15 #82 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": true}
+2026-12-28 05:22:15 #83 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": false}
+2026-12-28 05:22:16 #84 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:16 #85 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:16 #86 [terima] {"type": "speak", "sequence": ["Aplikasi"], "priority": 2, "origin": 346}
+2026-12-28 05:22:16 #87 [speak] ucapan diterima, panjang 8 karakter
+2026-12-28 05:22:19 #88 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:22:19 #89 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:22:19 #90 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:19 #91 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:19 #92 [terima] {"type": "speak", "sequence": ["TeamTalk X"], "priority": 2, "origin": 346}
+2026-12-28 05:22:19 #93 [speak] ucapan diterima, panjang 10 karakter
+2026-12-28 05:22:20 #94 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:22:20 #95 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:22:20 #96 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:20 #97 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:20 #98 [terima] {"type": "speak", "sequence": ["WhatsApp"], "priority": 2, "origin": 346}
+2026-12-28 05:22:20 #99 [speak] ucapan diterima, panjang 8 karakter
+2026-12-28 05:22:22 #100 [kirim] {"type": "key", "vk_code": 17, "extended": false, "pressed": true}
+2026-12-28 05:22:22 #101 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": true}
+2026-12-28 05:22:22 #102 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": false}
+2026-12-28 05:22:22 #103 [kirim] {"type": "key", "vk_code": 17, "extended": false, "pressed": false}
+2026-12-28 05:22:23 #104 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:23 #105 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:23 #106 [terima] {"type": "speak", "sequence": ["Microsoft Launcher"], "priority": 2, "origin": 346}
+2026-12-28 05:22:23 #107 [speak] ucapan diterima, panjang 18 karakter
+2026-12-28 05:22:25 #108 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:25 #109 [terima] {"type": "speak", "sequence": ["WhatsApp"], "priority": 2, "origin": 346}
+2026-12-28 05:22:25 #110 [speak] ucapan diterima, panjang 8 karakter
+2026-12-28 05:22:25 #111 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:25 #112 [terima] {"type": "speak", "sequence": ["WhatsApp"], "priority": 2, "origin": 346}
+2026-12-28 05:22:25 #113 [speak] ucapan diterima, panjang 8 karakter
+2026-12-28 05:22:26 #114 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:26 #115 [terima] {"type": "speak", "sequence": ["Login Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:22:26 #116 [speak] ucapan diterima, panjang 13 karakter
+2026-12-28 05:22:28 #117 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:22:28 #118 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:22:29 #119 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:29 #120 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:29 #121 [terima] {"type": "speak", "sequence": ["Pindah ke telepon lain?"], "priority": 2, "origin": 346}
+2026-12-28 05:22:29 #122 [speak] ucapan diterima, panjang 23 karakter
+2026-12-28 05:22:30 #123 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:30 #124 [terima] {"type": "speak", "sequence": ["Ilzam Club \ud83c\udfa4 Mengirim pesan suara (0.49)"], "priority": 2, "origin": 346}
+2026-12-28 05:22:30 #125 [speak] ucapan diterima, panjang 51 karakter
+2026-12-28 05:22:30 #126 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:30 #127 [terima] {"type": "speak", "sequence": ["\u200eVirtual Learning, teenagers generations. \ud83d\udcda\ud83c\udfa4 (6 pesan): ~\u202fVinawulan \ud83c\udfa4 Mengirim pesan suara (1.08)"], "priority": 2, "origin": 346}
+2026-12-28 05:22:30 #128 [speak] ucapan diterima, panjang 140 karakter
+2026-12-28 05:22:30 #129 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:30 #130 [terima] {"type": "speak", "sequence": ["\u200eLife In Nature Best Friend \ud83c\udf42 (39 pesan): ~\u202fVinawulan di bioskop kalau gak salah"], "priority": 2, "origin": 346}
+2026-12-28 05:22:30 #131 [speak] ucapan diterima, panjang 101 karakter
+2026-12-28 05:22:32 #132 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:22:32 #133 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:22:33 #134 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:33 #135 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:33 #136 [terima] {"type": "speak", "sequence": ["Transfer riwayat obrolan. Pindahkan seluruh riwayat akun ke telepon lain. Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:22:33 #137 [speak] ucapan diterima, panjang 81 karakter
+2026-12-28 05:22:34 #138 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:22:34 #139 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:22:34 #140 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:34 #141 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:34 #142 [terima] {"type": "speak", "sequence": ["Hapus semua obrolan. Jaga agar obrolan tetap privat dengan menghapusnya dari telepon ini. Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:22:34 #143 [speak] ucapan diterima, panjang 97 karakter
+2026-12-28 05:22:36 #144 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:22:36 #145 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:22:36 #146 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:37 #147 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:22:37 #148 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:22:37 #149 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:40 #150 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": true}
+2026-12-28 05:22:40 #151 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": false}
+2026-12-28 05:22:40 #152 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:40 #153 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:40 #154 [terima] {"type": "speak", "sequence": ["Transfer riwayat obrolan. Pindahkan seluruh riwayat akun ke telepon lain. Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:22:40 #155 [speak] ucapan diterima, panjang 81 karakter
+2026-12-28 05:22:47 #156 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": true}
+2026-12-28 05:22:47 #157 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": false}
+2026-12-28 05:22:48 #158 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:48 #159 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:48 #160 [terima] {"type": "speak", "sequence": ["Pindah ke telepon lain?"], "priority": 2, "origin": 346}
+2026-12-28 05:22:48 #161 [speak] ucapan diterima, panjang 23 karakter
+2026-12-28 05:22:54 #162 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:22:54 #163 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:22:54 #164 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:54 #165 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:54 #166 [terima] {"type": "speak", "sequence": ["Transfer riwayat obrolan. Pindahkan seluruh riwayat akun ke telepon lain. Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:22:54 #167 [speak] ucapan diterima, panjang 81 karakter
+2026-12-28 05:22:55 #168 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:22:55 #169 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:22:55 #170 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:55 #171 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:22:55 #172 [terima] {"type": "speak", "sequence": ["Hapus semua obrolan. Jaga agar obrolan tetap privat dengan menghapusnya dari telepon ini. Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:22:55 #173 [speak] ucapan diterima, panjang 97 karakter
+2026-12-28 05:22:58 #174 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:22:58 #175 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:22:59 #176 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:01 #177 [kirim] {"type": "key", "vk_code": 17, "extended": false, "pressed": true}
+2026-12-28 05:23:01 #178 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": true}
+2026-12-28 05:23:01 #179 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": false}
+2026-12-28 05:23:01 #180 [kirim] {"type": "key", "vk_code": 17, "extended": false, "pressed": false}
+2026-12-28 05:23:02 #181 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:02 #182 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:02 #183 [terima] {"type": "speak", "sequence": ["Hapus +62 895-1349-1447? Anda akan kehilangan secara permanen semua obrolan atau data akun lainnya yang tidak dicadangkan. Pelajari selengkapnya Hapus akun Batal Seret handle"], "priority": 2, "origin": 346}
+2026-12-28 05:23:02 #184 [speak] ucapan diterima, panjang 174 karakter
+2026-12-28 05:23:09 #185 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:23:09 #186 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:23:09 #187 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:09 #188 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:10 #189 [terima] {"type": "speak", "sequence": ["Hapus +62 895-1349-1447?"], "priority": 2, "origin": 346}
+2026-12-28 05:23:10 #190 [speak] ucapan diterima, panjang 24 karakter
+2026-12-28 05:23:10 #191 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:23:10 #192 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:23:11 #193 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:11 #194 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:11 #195 [terima] {"type": "speak", "sequence": ["Anda akan kehilangan secara permanen semua obrolan atau data akun lainnya yang tidak dicadangkan. Pelajari selengkapnya"], "priority": 2, "origin": 346}
+2026-12-28 05:23:11 #196 [speak] ucapan diterima, panjang 119 karakter
+2026-12-28 05:23:13 #197 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:23:13 #198 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:23:13 #199 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:14 #200 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:14 #201 [terima] {"type": "speak", "sequence": ["Hapus akun Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:23:14 #202 [speak] ucapan diterima, panjang 18 karakter
+2026-12-28 05:23:16 #203 [kirim] {"type": "key", "vk_code": 17, "extended": false, "pressed": true}
+2026-12-28 05:23:16 #204 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": true}
+2026-12-28 05:23:16 #205 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": false}
+2026-12-28 05:23:16 #206 [kirim] {"type": "key", "vk_code": 17, "extended": false, "pressed": false}
+2026-12-28 05:23:17 #207 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:17 #208 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:17 #209 [terima] {"type": "speak", "sequence": ["Hapus akun ini? \u200e+62 895-1349-1447 akan dihapus dari perangkat ini. Batal Hapus"], "priority": 2, "origin": 346}
+2026-12-28 05:23:17 #210 [speak] ucapan diterima, panjang 84 karakter
+2026-12-28 05:23:17 #211 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:17 #212 [terima] {"type": "speak", "sequence": ["Hapus akun ini?"], "priority": 2, "origin": 346}
+2026-12-28 05:23:17 #213 [speak] ucapan diterima, panjang 15 karakter
+2026-12-28 05:23:22 #214 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:23:22 #215 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:23:22 #216 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:23 #217 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:23 #218 [terima] {"type": "speak", "sequence": ["\u200e+62 895-1349-1447 akan dihapus dari perangkat ini."], "priority": 2, "origin": 346}
+2026-12-28 05:23:23 #219 [speak] ucapan diterima, panjang 56 karakter
+2026-12-28 05:23:25 #220 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:23:25 #221 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:23:25 #222 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:25 #223 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:25 #224 [terima] {"type": "speak", "sequence": ["Batal Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:23:25 #225 [speak] ucapan diterima, panjang 13 karakter
+2026-12-28 05:23:26 #226 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:23:26 #227 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:23:26 #228 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:26 #229 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:26 #230 [terima] {"type": "speak", "sequence": ["Hapus Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:23:26 #231 [speak] ucapan diterima, panjang 13 karakter
+2026-12-28 05:23:28 #232 [kirim] {"type": "key", "vk_code": 17, "extended": false, "pressed": true}
+2026-12-28 05:23:28 #233 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": true}
+2026-12-28 05:23:28 #234 [kirim] {"type": "key", "vk_code": 13, "extended": false, "pressed": false}
+2026-12-28 05:23:28 #235 [kirim] {"type": "key", "vk_code": 17, "extended": false, "pressed": false}
+2026-12-28 05:23:29 #236 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:29 #237 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:29 #238 [terima] {"type": "speak", "sequence": ["Menghapus akun\u2026"], "priority": 2, "origin": 346}
+2026-12-28 05:23:29 #239 [speak] ucapan diterima, panjang 20 karakter
+2026-12-28 05:23:30 #240 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:30 #241 [terima] {"type": "speak", "sequence": ["WhatsApp"], "priority": 2, "origin": 346}
+2026-12-28 05:23:30 #242 [speak] ucapan diterima, panjang 8 karakter
+2026-12-28 05:23:41 #243 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:23:41 #244 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:23:41 #245 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:41 #246 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:41 #247 [terima] {"type": "speak", "sequence": ["Bilah kemajuan. 0% 0%"], "priority": 2, "origin": 346}
+2026-12-28 05:23:41 #248 [speak] ucapan diterima, panjang 21 karakter
+2026-12-28 05:23:42 #249 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:23:42 #250 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:23:43 #251 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:46 #252 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": true}
+2026-12-28 05:23:46 #253 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": false}
+2026-12-28 05:23:46 #254 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:49 #255 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:49 #256 [terima] {"type": "speak", "sequence": ["WhatsApp"], "priority": 2, "origin": 346}
+2026-12-28 05:23:49 #257 [speak] ucapan diterima, panjang 8 karakter
+2026-12-28 05:23:52 #258 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:23:52 #259 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:23:52 #260 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:53 #261 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:23:53 #262 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:23:53 #263 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:54 #264 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": true}
+2026-12-28 05:23:54 #265 [kirim] {"type": "key", "vk_code": 38, "extended": true, "pressed": false}
+2026-12-28 05:23:54 #266 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:55 #267 [terima] {"type": "speak", "sequence": ["WhatsApp"], "priority": 2, "origin": 346}
+2026-12-28 05:23:55 #268 [speak] ucapan diterima, panjang 8 karakter
+2026-12-28 05:23:55 #269 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:55 #270 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:55 #271 [terima] {"type": "speak", "sequence": ["Panggilan, 4 notifikasi baru Tab"], "priority": 2, "origin": 346}
+2026-12-28 05:23:55 #272 [speak] ucapan diterima, panjang 32 karakter
+2026-12-28 05:23:55 #273 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:55 #274 [terima] {"type": "speak", "sequence": ["Filter chat diungkap"], "priority": 2, "origin": 346}
+2026-12-28 05:23:55 #275 [speak] ucapan diterima, panjang 20 karakter
+2026-12-28 05:23:55 #276 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:23:56 #277 [terima] {"type": "speak", "sequence": ["Cadangan Penyimpanan Google"], "priority": 2, "origin": 346}
+2026-12-28 05:23:56 #278 [speak] ucapan diterima, panjang 27 karakter
+2026-12-28 05:24:00 #279 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:24:00 #280 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:24:00 #281 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:00 #282 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:00 #283 [terima] {"type": "speak", "sequence": ["Cadangan Penyimpanan Google"], "priority": 2, "origin": 346}
+2026-12-28 05:24:00 #284 [speak] ucapan diterima, panjang 27 karakter
+2026-12-28 05:24:00 #285 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:24:00 #286 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:24:01 #287 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:01 #288 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:01 #289 [terima] {"type": "speak", "sequence": ["Cadangkan pesan dan media Anda"], "priority": 2, "origin": 346}
+2026-12-28 05:24:01 #290 [speak] ucapan diterima, panjang 30 karakter
+2026-12-28 05:24:01 #291 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:24:01 #292 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:24:01 #293 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:02 #294 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:02 #295 [terima] {"type": "speak", "sequence": ["Cadangkan obrolan dan media ke cloud agar tidak hilang saat Anda memiliki telepon Android baru."], "priority": 2, "origin": 346}
+2026-12-28 05:24:02 #296 [speak] ucapan diterima, panjang 95 karakter
+2026-12-28 05:24:02 #297 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:24:02 #298 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:24:02 #299 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:02 #300 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:02 #301 [terima] {"type": "speak", "sequence": ["Akun Google,Tidak ada yang dipilih Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:24:02 #302 [speak] ucapan diterima, panjang 42 karakter
+2026-12-28 05:24:03 #303 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:03 #304 [terima] {"type": "speak", "sequence": ["\u200e4 panggilan suara tak terjawab \u200eSelfi jabar\ud83d\udc9c, Karianto"], "priority": 2, "origin": 346}
+2026-12-28 05:24:03 #305 [speak] ucapan diterima, panjang 76 karakter
+2026-12-28 05:24:03 #306 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:24:03 #307 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:24:03 #308 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:03 #309 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:03 #310 [terima] {"type": "speak", "sequence": ["Pencadangan otomatis,Harian Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:24:03 #311 [speak] ucapan diterima, panjang 35 karakter
+2026-12-28 05:24:04 #312 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:04 #313 [terima] {"type": "speak", "sequence": ["Selfi jabar\ud83d\udc9c dia bisa, kenapa aku gak?"], "priority": 2, "origin": 346}
+2026-12-28 05:24:04 #314 [speak] ucapan diterima, panjang 49 karakter
+2026-12-28 05:24:04 #315 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:04 #316 [terima] {"type": "speak", "sequence": ["Saleh Ganteng aa"], "priority": 2, "origin": 346}
+2026-12-28 05:24:04 #317 [speak] ucapan diterima, panjang 16 karakter
+2026-12-28 05:24:04 #318 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:04 #319 [terima] {"type": "speak", "sequence": ["+62 821-4851-9673 Tes Ehsan nomor lama dihapus aja bang itu nggak dipakai lagi jadi yang disimpan nomor ini aja"], "priority": 2, "origin": 346}
+2026-12-28 05:24:04 #320 [speak] ucapan diterima, panjang 111 karakter
+2026-12-28 05:24:05 #321 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": true}
+2026-12-28 05:24:05 #322 [kirim] {"type": "key", "vk_code": 40, "extended": true, "pressed": false}
+2026-12-28 05:24:05 #323 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:05 #324 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:06 #325 [terima] {"type": "speak", "sequence": ["Sertakan video di obrolan,138 MB Beralih. Nonaktif."], "priority": 2, "origin": 346}
+2026-12-28 05:24:06 #326 [speak] ucapan diterima, panjang 51 karakter
+2026-12-28 05:24:06 #327 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:06 #328 [terima] {"type": "speak", "sequence": ["Selfi jabar\ud83d\udc9c dia bisa, kenapa aku gak?"], "priority": 2, "origin": 346}
+2026-12-28 05:24:06 #329 [speak] ucapan diterima, panjang 49 karakter
+2026-12-28 05:24:06 #330 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:06 #331 [terima] {"type": "speak", "sequence": ["Saleh Ganteng aa"], "priority": 2, "origin": 346}
+2026-12-28 05:24:06 #332 [speak] ucapan diterima, panjang 16 karakter
+2026-12-28 05:24:06 #333 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:06 #334 [terima] {"type": "speak", "sequence": ["+62 821-4851-9673 Tes Ehsan nomor lama dihapus aja bang itu nggak dipakai lagi jadi yang disimpan nomor ini aja"], "priority": 2, "origin": 346}
+2026-12-28 05:24:06 #335 [speak] ucapan diterima, panjang 111 karakter
+2026-12-28 05:24:10 #336 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:10 #337 [terima] {"type": "speak", "sequence": ["WhatsApp"], "priority": 2, "origin": 346}
+2026-12-28 05:24:10 #338 [speak] ucapan diterima, panjang 8 karakter
+2026-12-28 05:24:10 #339 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:11 #340 [terima] {"type": "speak", "sequence": ["Saleh Ganteng aa"], "priority": 2, "origin": 346}
+2026-12-28 05:24:11 #341 [speak] ucapan diterima, panjang 16 karakter
+2026-12-28 05:24:11 #342 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:11 #343 [terima] {"type": "speak", "sequence": ["+62 821-4851-9673 Tes Ehsan nomor lama dihapus aja bang itu nggak dipakai lagi jadi yang disimpan nomor ini aja"], "priority": 2, "origin": 346}
+2026-12-28 05:24:11 #344 [speak] ucapan diterima, panjang 111 karakter
+2026-12-28 05:24:13 #345 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:13 #346 [terima] {"type": "speak", "sequence": ["Selfi jabar\ud83d\udc9c dia bisa, kenapa aku gak?"], "priority": 2, "origin": 346}
+2026-12-28 05:24:13 #347 [speak] ucapan diterima, panjang 49 karakter
+2026-12-28 05:24:13 #348 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:13 #349 [terima] {"type": "speak", "sequence": ["+62 821-4851-9673 Tes Ehsan nomor lama dihapus aja bang itu nggak dipakai lagi jadi yang disimpan nomor ini aja"], "priority": 2, "origin": 346}
+2026-12-28 05:24:13 #350 [speak] ucapan diterima, panjang 111 karakter
+2026-12-28 05:24:42 #351 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:42 #352 [terima] {"type": "speak", "sequence": ["Anda sudah logout"], "priority": 2, "origin": 346}
+2026-12-28 05:24:42 #353 [speak] ucapan diterima, panjang 17 karakter
+2026-12-28 05:24:43 #354 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:43 #355 [terima] {"type": "speak", "sequence": ["Nomor telepon Anda tidak lagi terdaftar dengan WhatsApp di telepon ini."], "priority": 2, "origin": 346}
+2026-12-28 05:24:43 #356 [speak] ucapan diterima, panjang 71 karakter
+2026-12-28 05:24:44 #357 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:44 #358 [terima] {"type": "speak", "sequence": ["Tidak sengaja logout?"], "priority": 2, "origin": 346}
+2026-12-28 05:24:44 #359 [speak] ucapan diterima, panjang 21 karakter
+2026-12-28 05:24:45 #360 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:45 #361 [terima] {"type": "speak", "sequence": ["Login kembali Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:24:45 #362 [speak] ucapan diterima, panjang 21 karakter
+2026-12-28 05:24:46 #363 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:46 #364 [terima] {"type": "speak", "sequence": ["Agar obrolan tetap privat saat berpindah ke telepon baru, kami sarankan untuk menghapus semua obrolan WhatsApp dari telepon ini. Hapus obrolan."], "priority": 2, "origin": 346}
+2026-12-28 05:24:46 #365 [speak] ucapan diterima, panjang 143 karakter
+2026-12-28 05:24:47 #366 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:47 #367 [terima] {"type": "speak", "sequence": ["Hapus obrolan Tautan"], "priority": 2, "origin": 346}
+2026-12-28 05:24:47 #368 [speak] ucapan diterima, panjang 20 karakter
+2026-12-28 05:24:52 #369 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:52 #370 [terima] {"type": "speak", "sequence": ["Beranda"], "priority": 2, "origin": 346}
+2026-12-28 05:24:52 #371 [speak] ucapan diterima, panjang 7 karakter
+2026-12-28 05:24:52 #372 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:52 #373 [terima] {"type": "speak", "sequence": ["Perluas dok Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:24:52 #374 [speak] ucapan diterima, panjang 19 karakter
+2026-12-28 05:24:52 #375 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:52 #376 [terima] {"type": "speak", "sequence": ["Microsoft Launcher"], "priority": 2, "origin": 346}
+2026-12-28 05:24:52 #377 [speak] ucapan diterima, panjang 18 karakter
+2026-12-28 05:24:53 #378 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:53 #379 [terima] {"type": "speak", "sequence": ["Telepon , 1 dari 2 di dok"], "priority": 2, "origin": 346}
+2026-12-28 05:24:53 #380 [speak] ucapan diterima, panjang 25 karakter
+2026-12-28 05:24:54 #381 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:55 #382 [terima] {"type": "speak", "sequence": ["Message , 2 dari 2 di dok"], "priority": 2, "origin": 346}
+2026-12-28 05:24:55 #383 [speak] ucapan diterima, panjang 25 karakter
+2026-12-28 05:24:57 #384 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:57 #385 [terima] {"type": "speak", "sequence": ["Telepon , 1 dari 2 di dok"], "priority": 2, "origin": 346}
+2026-12-28 05:24:57 #386 [speak] ucapan diterima, panjang 25 karakter
+2026-12-28 05:24:58 #387 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:58 #388 [terima] {"type": "speak", "sequence": ["Perluas dok Tombol."], "priority": 2, "origin": 346}
+2026-12-28 05:24:58 #389 [speak] ucapan diterima, panjang 19 karakter
+2026-12-28 05:24:59 #390 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:24:59 #391 [terima] {"type": "speak", "sequence": ["Telegram"], "priority": 2, "origin": 346}
+2026-12-28 05:24:59 #392 [speak] ucapan diterima, panjang 8 karakter
+2026-12-28 05:24:59 #393 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:25:00 #394 [terima] {"type": "speak", "sequence": ["WhatsApp"], "priority": 2, "origin": 346}
+2026-12-28 05:25:00 #395 [speak] ucapan diterima, panjang 8 karakter
+2026-12-28 05:25:00 #396 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:25:00 #397 [terima] {"type": "speak", "sequence": ["TeamTalk X"], "priority": 2, "origin": 346}
+2026-12-28 05:25:00 #398 [speak] ucapan diterima, panjang 10 karakter
+2026-12-28 05:25:02 #399 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:25:02 #400 [terima] {"type": "speak", "sequence": ["Aplikasi"], "priority": 2, "origin": 346}
+2026-12-28 05:25:02 #401 [speak] ucapan diterima, panjang 8 karakter
+2026-12-28 05:25:37 #402 [terima] {"type": "ping"}
+2026-12-28 05:25:56 #403 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:25:56 #404 [terima] {"type": "speak", "sequence": ["Layar mati"], "priority": 2, "origin": 346}
+2026-12-28 05:25:56 #405 [speak] ucapan diterima, panjang 10 karakter
+2026-12-28 05:25:58 #406 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:25:58 #407 [terima] {"type": "speak", "sequence": ["05:25 Tingkat baterai: 98"], "priority": 2, "origin": 346}
+2026-12-28 05:25:58 #408 [speak] ucapan diterima, panjang 25 karakter
+2026-12-28 05:26:03 #409 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:26:04 #410 [terima] {"type": "speak", "sequence": ["TeamTalk X"], "priority": 2, "origin": 346}
+2026-12-28 05:26:04 #411 [speak] ucapan diterima, panjang 10 karakter
+2026-12-28 05:26:04 #412 [terima] {"type": "cancel", "origin": 346}
+2026-12-28 05:26:04 #413 [terima] {"type": "speak", "sequence": ["WhatsApp"], "priority": 2, "origin": 346}
+2026-12-28 05:26:04 #414 [speak] ucapan diterima, panjang 8 karakter
+2026-12-28 05:26:29 #415 [close] tutup koneksi
+2026-12-28 05:26:29 #416 [sesi] selesai: disconnect
+2026-12-28 05:26:30 #417 [close] tutup koneksi
+2026-12-28 05:26:30 #418 [sesi] selesai: disconnect
